@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
   <title>Gergo Arany | Developer</title>
   <style>
     body {
@@ -11,35 +11,37 @@
       padding: 0;
       color: #333;
       background-color: #f4f4f9;
+      background-image: url('path/to/your/background-image.jpg');
+      background-size: cover;
+      background-position: center;
     }
     nav {
-      background-color: #007BFF;
-      padding: 10px 0;
+      background-color: rgba(0, 0, 0, 0.7);
+      padding: 20px 0;
       text-align: center;
+      z-index: 1000;
+      position: sticky;
+      top: 0;
     }
     nav a {
       color: #fff;
       text-decoration: none;
       margin: 0 15px;
+      font-size: 18px;
     }
     nav a:hover {
       text-decoration: underline;
     }
     main {
       width: 80%;
-      margin: 70px auto 20px;
-      background-color: #fff;
+      margin: 100px auto 20px;
+      background-color: rgba(255, 255, 255, 0.8);
       padding: 20px;
       box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+      z-index: 999;
     }
-    h1 {
-      color: #007BFF;
-    }
-    h2 {
-      color: #0056b3;
-    }
-    p {
-      line-height: 1.6;
+    h1, h2, p {
+      text-align: center;
     }
     a {
       color: #007BFF;
@@ -58,7 +60,7 @@
   </nav>
   <main>
     <section id="about">
-      <h1>Gergo Arany</h1>
+      <h1>About</h1>
       <p>Aspiring open-source contributor interested in cloud and developer tools.</p>
     </section>
     <section id="contributions">
