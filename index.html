@@ -7,14 +7,27 @@
   <style>
     body {
       font-family: Arial, sans-serif;
-      background-color: #f4f4f9;
       margin: 0;
       padding: 0;
       color: #333;
+      background-color: #f4f4f9;
+    }
+    nav {
+      background-color: #007BFF;
+      padding: 10px 0;
+      text-align: center;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 15px;
+    }
+    nav a:hover {
+      text-decoration: underline;
     }
     main {
       width: 80%;
-      margin: 50px auto;
+      margin: 70px auto 20px;
       background-color: #fff;
       padding: 20px;
       box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
@@ -38,21 +51,30 @@
   </style>
 </head>
 <body>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#contributions">Contributions</a>
+    <a href="#contact">Contact</a>
+  </nav>
   <main>
-    <h1>Gergo Arany</h1>
-    <p>Aspiring open-source contributor interested in cloud and developer tools.</p>
-
-    <h2>Contributions</h2>
-    <article>
-      <h3>Project name</h3>
-      <p>Briefly describe the specific change you made and why it was useful.</p>
-      <p>Status: Merged</p>
-      <a href="PASTE-PULL-REQUEST-URL-HERE">View pull request</a>
-    </article>
-
-    <h2>Contact</h2>
-    <p><a href="https://github.com/GergoAranyDEV">GitHub</a></p>
-    <p><a href="PASTE-LINKEDIN-PROFILE-URL-HERE">LinkedIn</a></p>
+    <section id="about">
+      <h1>Gergo Arany</h1>
+      <p>Aspiring open-source contributor interested in cloud and developer tools.</p>
+    </section>
+    <section id="contributions">
+      <h2>Contributions</h2>
+      <article>
+        <h3>Project name</h3>
+        <p>Briefly describe the specific change you made and why it was useful.</p>
+        <p>Status: Merged</p>
+        <a href="PASTE-PULL-REQUEST-URL-HERE">View pull request</a>
+      </article>
+    </section>
+    <section id="contact">
+      <h2>Contact</h2>
+      <p><a href="https://github.com/GergoAranyDEV">GitHub</a></p>
+      <p><a href="PASTE-LINKEDIN-PROFILE-URL-HERE">LinkedIn</a></p>
+    </section>
   </main>
 </body>
 </html>
