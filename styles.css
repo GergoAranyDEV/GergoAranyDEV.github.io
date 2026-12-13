@@ -16,8 +16,6 @@ nav {
   justify-content: center;
   align-items: center;
   flex-wrap: nowrap; /* keep links on one row */
-  gap: clamp(6px, 3vw, 15px);
-  padding: 12px 6px;
   background-color: rgba(0, 0, 0, 0.7);
   padding: 20px 0;
   text-align: center;
@@ -32,8 +30,6 @@ nav a {
   white-space: nowrap; /* don't break a link's text */
   color: #fff;
   text-decoration: none;
-  margin: 0 15px;
-  font-size: 18px;
 }
 
 nav a:hover {
