@@ -48,3 +48,10 @@ a {
 a:hover {
   text-decoration: underline;
 }
+#selfpic img 
+{
+    width: 200px; 
+    height: 200px;
+    object-fit: cover;
+    margin-left: 800px;
+}
