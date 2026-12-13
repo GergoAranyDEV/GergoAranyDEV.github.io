@@ -22,7 +22,7 @@ nav {
   z-index: 1000;
   position: sticky;
   top: 0;
-  gap: 14px;
+  gap: 80px;
 }
 
 nav a {
